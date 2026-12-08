@@ -12,5 +12,6 @@ um agente que irar ajuntar as informações do briefing através de um chat, mar
 ### Métrica de sucesso
 Aumento da agilidade no processo, redução do retrabalho e aumento da produtividade.
 
-##Fluxo do diagrama 
+## Fluxo do diagrama
+
 <img width="642" height="972" alt="Diagrama agente N8N  briefing e agenda drawio" src="https://github.com/user-attachments/assets/3eb05b27-3b6c-4ed4-ba1e-f8cc9a6273f8" />
