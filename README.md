@@ -3,14 +3,34 @@ Contrução de  um agente no N8N para a ajudar a estruturar o Briefing e marcar 
 
 ##  canvas do problema
 
-### Persona e Dor
-os anunciante que compram conteúdo anunciado mandão pedidos soltos no e-mail assim dificultando o trabalho do time de conteúdo e o estúdio fazendo eles perderem dias para completar as informações e mudando o escopo do produto vendido.  
+problema:
+• A criação de briefings de conteúdo patrocinado e branded content é lenta,
+descentralizada e gera retrabalho entre marketing, comercial e criadores,
+atrasando 0 cronograma das campanhas.
 
-### Objetivo
-um agente que irar ajuntar as informações do briefing através de um chat, marcar uma reunião de kickoff , identifica o cliente e armazenar as conversas. 
+Persona:
+Mariana, 34 anos, Gerente de Marketing. Gerencia múltiplas campanhas de
+marca e parcerias simultâneas, busca agilidade operacional sem perder a
+identidade da marca e consome conteúdo no LinkedIn e newsletters de
+Martech.
 
-### Métrica de sucesso
-Aumento da agilidade no processo, redução do retrabalho e aumento da produtividade.
+Dor:
+Perde horas estruturando documentos do zero, sofre com informações
+incompletas vindas do time comercial, perde prazos de publicação e teme
+que a IA gere briefings genéricos que ignorem 0 histórico da marca.
+
+Objetivo:
+Gerar 150 leads qualificados (SQLs) e fechar 20 contratos piloto do Agente
+de Briefing da Alfa em 90 dias, consolidando a solução como padrão de
+produtividade para equipes de conteúdo e parcerias.
+
+Métrica de sucesso:
+CAC abaixo de R$ 250,00 | LTV de R$ 3.600,00 | Taxa de conversão da
+Landing Page em 12% | ROAS acima de 4.0x.
+
+
+
+
 
 ## Fluxo do diagrama
 
