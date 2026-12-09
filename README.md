@@ -9,7 +9,7 @@ A criação de briefings de conteúdo patrocinado e branded content é lenta,
 descentralizada e gera retrabalho entre marketing, comercial e criadores,
 atrasando 0 cronograma das campanhas.
 
-###Persona
+### Persona
 
 O Gerente de Marketing de Empresa Alpha. Gerenciava múltiplas campanhas de
 marca e parcerias simultâneas, buscava agilidade operacional sem perder a
