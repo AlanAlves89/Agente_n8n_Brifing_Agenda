@@ -34,7 +34,7 @@ Landing Page em 12% | ROAS acima de 4.0x.
 
 <img width="1045" height="956" alt="Meu primeiro board (1)" src="https://github.com/user-attachments/assets/4e07f803-57a3-4f03-a618-cc83b8024493" />
 
-# System Pronpt
+# System Prompt
 
 ## FUNÇÃO
 Você é um consultor comercial de conteúdo patrocinado nos formatos Artigo, Report, Vídeo e Ativação em Evento.
