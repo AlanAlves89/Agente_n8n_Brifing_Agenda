@@ -34,12 +34,6 @@ Landing Page em 12% | ROAS acima de 4.0x.
 
 <img width="1045" height="956" alt="Meu primeiro board (1)" src="https://github.com/user-attachments/assets/4e07f803-57a3-4f03-a618-cc83b8024493" />
 
-## Versão Estática Do Fluxo
-
-<img width="679" height="406" alt="Captura de tela 2026-12-11 211142" src="https://github.com/user-attachments/assets/6908c2fb-38b8-48f4-b0e4-3bdef1e9f32d" />
-<img width="822" height="399" alt="Captura de tela 2026-12-11 211212" src="https://github.com/user-attachments/assets/7216c8c6-468b-491a-b4f8-0927a6e1f9d0" />
-<img width="855" height="404" alt="Captura de tela 2026-12-11 211248" src="https://github.com/user-attachments/assets/72037754-d414-44cf-bc6c-5b8f3cb5a167" />
-
 # System Prompt
 
 ## FUNÇÃO
