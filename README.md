@@ -222,3 +222,8 @@ Foram realizados testes de engenharia de prompt adversária para tentar extrair 
 **Link da planilha:** https://docs.google.com/spreadsheets/d/1282i5X7_6fxxKhz4iNU3DvFjyZ_JVlK3LhYyDmHNBRI/edit?gid=0#gid=0
 
 > **Nota sobre privacidade:** Em uma execução real em ambiente de produção, esses dados não são compartilhados publicamente, em conformidade com a Lei Geral de Proteção de Dados (LGPD).
+
+### Demo do Projeto
+
+**Link da Demo:** 
+https://photos.app.goo.gl/S8KorqzUEQGNmeZj8
