@@ -223,6 +223,11 @@ Foram realizados testes de engenharia de prompt adversária para tentar extrair 
 
 > **Nota sobre privacidade:** Em uma execução real em ambiente de produção, esses dados não são compartilhados publicamente, em conformidade com a Lei Geral de Proteção de Dados (LGPD).
 
+### Slides da Apresentação
+
+[Apresentacao_Agente_de_Briefing_n8n.pptx](https://github.com/user-attachments/files/36286844/Apresentacao_Agente_de_Briefing_n8n.pptx)
+
+
 ### Demo do Projeto
 
 **Link da Demo:** 
