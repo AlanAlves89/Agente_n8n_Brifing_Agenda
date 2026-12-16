@@ -168,8 +168,7 @@ Não duplique registros, reuniões ou solicitações de revisão. Não aprove co
 
 <img width="1911" height="973" alt="image" src="https://github.com/user-attachments/assets/599fbd33-f39e-4b1e-a684-13834d38db6b" />
 
-**Link do chat:** https://vefori2581.app.n8n.cloud/webhook/7b78ca2a-5c0a-4140-88bb-05920bec2523/chat
-
+**Link do chat:** https://dobed50816.app.n8n.cloud/webhook/aac4c038-d5b2-4a84-99ed-8bfd425c83e9/chat
 ### Tabela de Testes
 
 | Cenário | Entrada / Ação | Comportamento Esperado e Observado | Status |
